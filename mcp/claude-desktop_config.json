@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "beehours": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://app.beehours.com/mcp",
+        "--header",
+        "Authorization:${BEEHOURS_AUTH_HEADER}"
+      ],
+      "env": {
+        "BEEHOURS_AUTH_HEADER": "Bearer PASTE_YOUR_BEEHOURS_API_KEY_HERE"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "beehours",
+  "version": "1.4.0",
+  "description": "Log hours (with an optional task type), log a whole day in one message, run your timer, submit your week, log expenses and work the approval queue in Beehours from Claude. Optional, off by default: record when you work in Claude Code (times and folder names only) and sort it into your timesheet later. The Beehours MCP server, seven skills and the capture hooks.",
+  "author": {
+    "name": "Beehours"
+  },
+  "homepage": "https://app.beehours.com/settings/agent-docs#claude-setup",
+  "repository": "https://github.com/EOLPH/beehours-ai",
+  "license": "MIT",
+  "userConfig": {
+    "api_key": {
+      "type": "string",
+      "title": "Beehours API key",
+      "description": "Create one at https://app.beehours.com/settings/api-keys. A key starting bh_time_ can only track and submit your own time (recommended); one starting bh_full_ can do everything you can in Beehours, which expenses and approvals need.",
+      "sensitive": true,
+      "required": true
+    }
+  }
+}

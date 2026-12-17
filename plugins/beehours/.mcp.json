@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "beehours": {
+      "type": "http",
+      "url": "https://app.beehours.com/mcp",
+      "headers": {
+        "Authorization": "Bearer ${user_config.api_key}"
+      }
+    }
+  }
+}
