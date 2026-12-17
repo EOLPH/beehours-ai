@@ -48,7 +48,29 @@ Signing in with a "Connect" button (no key to paste) for Claude.ai, ChatGPT and 
 
 ## Command-line tools
 
-CLI downloads: coming soon.
+The `beehours` command runs from a terminal or a script. It works with the same things as the web app and the AI tools: time, timesheets, approvals, expenses, reports, invoices, estimates and payments.
+
+macOS and Linux:
+
+```bash
+curl -fsSL https://github.com/EOLPH/beehours-ai/releases/latest/download/install.sh | sh
+```
+
+Windows (PowerShell):
+
+```powershell
+irm https://github.com/EOLPH/beehours-ai/releases/latest/download/install.ps1 | iex
+```
+
+Then sign in:
+
+```bash
+beehours login
+```
+
+Paste an API key when asked. Make one in [Settings, then API Keys](https://app.beehours.com/settings/api-keys) at https://app.beehours.com. Run `beehours help` to see every command.
+
+The installers check each download against the published `SHA256SUMS` file and stop if it does not match. Commands that email a client or change a document, such as `beehours invoice send`, ask first; scripts must pass `--yes`.
 
 ## License
 
